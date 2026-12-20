@@ -9,6 +9,6 @@ Taegeukgi and taegeuk drawn procedurally (Python) to the official proportions an
 
 # Credits (G)
 NASA photos (public domain, NASA media guidelines; no NASA/SpaceX logos used):
-- KSC-20230314-PH-SPX02_0002 "SpaceX CRS-27 Liftoff" (Falcon 9 plume, sides) https://images.nasa.gov/details/KSC-20230314-PH-SPX02_0002
+- KSC-20230314-PH-KNO07_0013 "NASA/SpaceX CRS-27 Liftoff" (Falcon 9 plume, sides) https://images.nasa.gov/details/KSC-20230314-PH-KNO07_0013
 - iss073e0118626 "The waning crescent Moon above Earth's horizon" (hood) https://images.nasa.gov/details/iss073e0118626
 - KSC-20250226-PH-KWC01_0001 "SpaceX CLPS IM-2 Liftoff" (rear) https://images.nasa.gov/details/KSC-20250226-PH-KWC01_0001
